@@ -87,3 +87,50 @@ button:disabled {
     box-shadow: none;
 }
 
+/* Celebration style */
+#celeration-screen h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.message {
+    font-size: 20px;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    color: var(--ivory);
+    max-width: 500px;
+    margin: 0 auto 30px;
+}
+
+#restart-btn {
+    background-color: transparent;
+    color: var(--gold);
+}
+
+#restart-btn:hover {
+    background-color: var(--gold);
+    color: var(--navy);
+}
+
+.hidden {
+    display: none;
+}   
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 26px;
+    }
+    #countdown {
+        font-size: 100px;
+    }
+    #celeration-screen h1 {
+        font-size: 40px;
+    }
+    .message {
+        font-size: 16px;
+    }
+    .year {
+        font-size: 16px;
+        letter-spacing: 5px;
+    }
+}
