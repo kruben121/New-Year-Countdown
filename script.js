@@ -45,7 +45,7 @@ function launchConfetti() {
         spread: 100,
         startVelocity: 30,
         origin: { y: 0.6 },
-        color: ["#f5d58e", "#e9c89a", "#f5e0ae", "#e5dece", "#b7cbea"],
+        colors: ["#f5d58e", "#e9c89a", "#f5e0ae", "#e5dece", "#b7cbea"],
         disableForReducedMotion: true
     });
 }

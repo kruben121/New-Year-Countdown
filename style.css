@@ -134,3 +134,25 @@ button:disabled {
         letter-spacing: 5px;
     }
 }
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle, #f5d58e 1px, transparent 2px),
+        radial-gradient(circle, #ffffff 1px, transparent 2px);
+    background-size: 110px 130px, 170px 190px;
+    background-position: 20px 30px, 60px 80px;
+    opacity: 0.3;
+    pointer-events: none;
+    animation: twinkle 3s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+    from {
+        opacity: 0.15;
+    }
+    to {
+        opacity: 0.5;
+    }
+}
