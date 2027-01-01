@@ -4,10 +4,13 @@ const startBtn = document.getElementById('start-btn');
 const countdownScreen = document.getElementById('countdown-screen');
 const celebrationScreen = document.getElementById('celebration-screen');
 
+const restartBtn = document.getElementById('restart-btn');
+
 let count = 10;
 let timer;
 
 startBtn.addEventListener("click", startCountdown);
+restartBtn.addEventListener("click", restartCountdown);
 
 function startCountdown() {
     count = 10;
@@ -45,4 +48,19 @@ function launchConfetti() {
         color: ["#f5d58e", "#e9c89a", "#f5e0ae", "#e5dece", "#b7cbea"],
         disableForReducedMotion: true
     });
+}
+
+function restartCountdown() {
+    clearInterval(timer);
+
+    count = 10;
+    countdown.textContent = count;
+    
+    startBtn.disabled = false;
+    startBtn.textContent = "Start Countdown";
+
+    celebrationScreen.classList.add("hidden");
+    countdownScreen.classList.remove("hidden");
+
+    confetti.reset();
 }
