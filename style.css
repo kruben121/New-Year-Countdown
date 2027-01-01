@@ -1,0 +1,89 @@
+:root {
+    --midnight: #0a1223;
+    --navy: #101a30;
+    --slate-blue: #253551;
+    --gold: #f5d58e;
+    --soft-gold: #e9c98a;
+    --champagne: #f5e0ae;
+    --ivory: #e5d3ce;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(
+        ellipse at bottom,
+        var(--slate-blue),
+        var(--navy),
+        var(--midnight)
+    );
+
+    font-family: Georgia, serif;
+    color: var(--gold);
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Countdown style */
+.year {
+    font-size: 20px;
+    letter-spacing: 10px;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 36px;
+    font-weight: normal;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+#countdown {
+    font-size: 150px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 20px 0 30px;
+    text-shadow: 0 0 30px rgba(245, 213, 142, 0.3);
+    font-variant-numeric: tabular-nums;
+}
+
+button {
+    padding: 14px 30px;
+    border: 1px solid var(--champagne);
+    border-radius: 30px;
+    background-color: var(--gold);
+    color: var(--navy);
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--champagne);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(245, 213, 142, 0.2);
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: default;
+    transition: none;
+    box-shadow: none;
+}
+
